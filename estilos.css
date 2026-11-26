@@ -1,0 +1,92 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  font-family: system-ui, sans-serif;
+  background: #104536;
+  color: #fff;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 12px;
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+  overflow-wrap: anywhere;
+}
+
+#estado {
+  min-height: 3em;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+section {
+  margin: 16px 0;
+  padding: 18px;
+  border: 1px solid #1b7e52;
+  border-radius: 12px;
+  background: #019966;
+}
+
+.mano {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 80px;
+}
+
+.carta {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 80px;
+  border-radius: 7px;
+  border: 1px solid rgb(0 0 0 / 30%);
+  box-shadow: 2px 2px 3px rgb(0 0 0 / 20%);
+  background: #fffdf7;
+  color: #171717;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.carta.roja {
+  color: #aa1831;
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 6px;
+  background: #e1c27b;
+  color: #222;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.puntos-excedidos{
+  color:  #ff9999;
+  font-weight: bold;
+}

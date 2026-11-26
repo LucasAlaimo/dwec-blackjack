@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlackJack</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="juego.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>BlackJack</h1>
+
+    <p id="estado" role="status">Esperando al jugador…</p>
+
+    <section>
+      <h2>Banca · <span id="puntos-banca">0</span> puntos</h2>
+      <div id="mano-banca" class="mano"></div>
+    </section>
+
+    <section>
+      <h2>
+        <span id="nombre-jugador">Jugador</span> ·
+        <span id="puntos-jugador">0</span> puntos
+      </h2>
+      <div id="mano-jugador" class="mano"></div>
+    </section>
+
+    <div class="acciones">
+      <button id="pedir" type="button" disabled>Pedir carta</button>
+      <button id="plantarse" type="button" disabled>Plantarse</button>
+      <button id="reiniciar" type="button" hidden>Volver a jugar</button>
+      <button id="cambiar-jugador" type="button" hidden>Cambiar de jugador</button>
+    </div>
+  </main>
+</body>
+</html>
